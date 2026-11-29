@@ -85,22 +85,22 @@
       "injured": false
     },
     {
+      "name": "Reinier",
+      "number": "18",
+      "position": "Forward",
+      "injured": true
+    },
+    {
       "name": "T. Borbas",
       "number": "18",
       "position": "Forward",
       "injured": false
     },
     {
-      "name": "Reinier",
-      "number": "19",
-      "position": "Forward",
-      "injured": true
-    },
-    {
       "name": "A. Minda",
       "number": "27",
       "position": "Forward",
-      "injured": true
+      "injured": false
     },
     {
       "name": "C. C. Soares",
@@ -158,7 +158,7 @@
     },
     {
       "name": "Maycon",
-      "number": "8",
+      "number": "7",
       "position": "Midfielder",
       "injured": true
     },
@@ -190,7 +190,7 @@
       "name": "A. Franco",
       "number": "21",
       "position": "Midfielder",
-      "injured": true
+      "injured": false
     },
     {
       "name": "T. Pérez",
