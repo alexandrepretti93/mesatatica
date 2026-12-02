@@ -82,7 +82,7 @@
       "name": "M. Cassierra",
       "number": "9",
       "position": "Forward",
-      "injured": false
+      "injured": true
     },
     {
       "name": "Reinier",
@@ -100,7 +100,7 @@
       "name": "A. Minda",
       "number": "27",
       "position": "Forward",
-      "injured": false
+      "injured": true
     },
     {
       "name": "C. C. Soares",
