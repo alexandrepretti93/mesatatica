@@ -61,12 +61,6 @@
       "injured": false
     },
     {
-      "name": "Wanderson",
-      "number": "42",
-      "position": "Defender",
-      "injured": false
-    },
-    {
       "name": "P. H. L. Barbosa",
       "number": "53",
       "position": "Defender",
@@ -223,12 +217,6 @@
       "injured": false
     },
     {
-      "name": "V. Almeida",
-      "number": "45",
-      "position": "Midfielder",
-      "injured": false
-    },
-    {
       "name": "Gutte",
       "number": "48",
       "position": "Midfielder",
@@ -237,12 +225,6 @@
     {
       "name": "Gutte",
       "number": "48",
-      "position": "Midfielder",
-      "injured": false
-    },
-    {
-      "name": "E. Soares",
-      "number": "58",
       "position": "Midfielder",
       "injured": false
     }
