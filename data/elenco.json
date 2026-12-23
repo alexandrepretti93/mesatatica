@@ -55,12 +55,6 @@
       "injured": false
     },
     {
-      "name": "P. H. L. Barbosa",
-      "number": "53",
-      "position": "Defender",
-      "injured": false
-    },
-    {
       "name": "M. Cassierra",
       "number": "9",
       "position": "Forward",
@@ -93,6 +87,12 @@
     {
       "name": "Dudu",
       "number": "92",
+      "position": "Forward",
+      "injured": false
+    },
+    {
+      "name": "Jonatas",
+      "number": "00",
       "position": "Forward",
       "injured": false
     },
@@ -195,6 +195,12 @@
     {
       "name": "M. Cissé",
       "number": "39",
+      "position": "Midfielder",
+      "injured": false
+    },
+    {
+      "name": "A. Koné",
+      "number": "00",
       "position": "Midfielder",
       "injured": false
     }
