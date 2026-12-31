@@ -61,13 +61,19 @@
       "injured": false
     },
     {
+      "name": "J. Santos",
+      "number": "7",
+      "position": "Forward",
+      "injured": false
+    },
+    {
       "name": "M. Cassierra",
       "number": "9",
       "position": "Forward",
       "injured": false
     },
     {
-      "name": "T. Borbas",
+      "name": "Cadu",
       "number": "18",
       "position": "Forward",
       "injured": false
@@ -87,6 +93,12 @@
     {
       "name": "C. C. Soares",
       "number": "29",
+      "position": "Forward",
+      "injured": false
+    },
+    {
+      "name": "J. Marcelo",
+      "number": "79",
       "position": "Forward",
       "injured": false
     },
@@ -145,6 +157,12 @@
       "injured": false
     },
     {
+      "name": "R. Santos",
+      "number": "8",
+      "position": "Midfielder",
+      "injured": false
+    },
+    {
       "name": "G. Scarpa",
       "number": "10",
       "position": "Midfielder",
@@ -153,6 +171,12 @@
     {
       "name": "Bernard",
       "number": "11",
+      "position": "Midfielder",
+      "injured": false
+    },
+    {
+      "name": "F. Vera",
+      "number": "15",
       "position": "Midfielder",
       "injured": false
     },
@@ -171,12 +195,6 @@
     {
       "name": "A. Franco",
       "number": "21",
-      "position": "Midfielder",
-      "injured": false
-    },
-    {
-      "name": "T. Pérez",
-      "number": "25",
       "position": "Midfielder",
       "injured": false
     },
