@@ -55,6 +55,12 @@
       "injured": false
     },
     {
+      "name": "M. Jesus",
+      "number": "00",
+      "position": "Defender",
+      "injured": false
+    },
+    {
       "name": "Xavier",
       "number": "00",
       "position": "Defender",
@@ -230,6 +236,18 @@
     },
     {
       "name": "D. Kauã",
+      "number": "00",
+      "position": "Midfielder",
+      "injured": false
+    },
+    {
+      "name": "G. Menino",
+      "number": "00",
+      "position": "Midfielder",
+      "injured": false
+    },
+    {
+      "name": "P. Vitor",
       "number": "00",
       "position": "Midfielder",
       "injured": false
